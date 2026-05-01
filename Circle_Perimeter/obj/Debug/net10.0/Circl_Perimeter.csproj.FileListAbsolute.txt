@@ -1,0 +1,15 @@
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\bin\Debug\net10.0\Circl_Perimeter.exe
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\bin\Debug\net10.0\Circl_Perimeter.deps.json
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\bin\Debug\net10.0\Circl_Perimeter.runtimeconfig.json
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\bin\Debug\net10.0\Circl_Perimeter.dll
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\bin\Debug\net10.0\Circl_Perimeter.pdb
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.GeneratedMSBuildEditorConfig.editorconfig
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.AssemblyInfoInputs.cache
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.AssemblyInfo.cs
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.csproj.CoreCompileInputs.cache
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.sourcelink.json
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.dll
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\refint\Circl_Perimeter.dll
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.pdb
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\Circl_Perimeter.genruntimeconfig.cache
+C:\project\Homeworks_initial_programming_csharp\Circle_Perimeter\obj\Debug\net10.0\ref\Circl_Perimeter.dll
